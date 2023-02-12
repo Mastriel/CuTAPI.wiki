@@ -4,7 +4,7 @@
 **NOTE: CuTAPI only supports 1.19.2 right now. It's likely that it'll work on other versions, however 1.19.2 is the target for now.**
 
 Firstly, grab a compiled JAR of the plugin from the Releases tab. Secondly, get the JAR file of the plugin that uses CuTAPI 
-and put both JARs in your plugins folder on your Paper server.
+and put both JARs in your plugins folder on your Paper server. Lastly, you're going to want to grab yourself the latest version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/).
 
 That's it! To get custom items, you can use `/cutgive <player> <namespaced-item> [quantity]` (which requires permission `cutapi.admin.give`).
 In future releases, there will be more commands to manipulate items and other features added.
@@ -13,7 +13,7 @@ In future releases, there will be more commands to manipulate items and other fe
 
 ### Using the library
 
-Create yourself a new PaperMC plugin, preferably using Kotlin (or add this to your existing plugin)
+Create yourself a new PaperMC plugin, preferably using Kotlin (or add this to your existing plugin).
 
 Add this to your `build.gradle.kts` file. Other build systems work, but you may want to get the 
 details for those from [JitPack](https://jitpack.io/#Mastriel/CuTAPI).
