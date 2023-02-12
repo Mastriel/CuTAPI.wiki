@@ -75,7 +75,7 @@ class LightningStrikeBehavior(damage: Int) : ItemBehavior() {
 ```
 
 ### Tip
-If a hook does not exist, then you can still use ItemBehaviors! You simply will have to fall back to a normal Bukkit Event Listener and call your own hook.
+If a hook that you need does not exist, then you can still use ItemBehaviors! You simply will have to fall back to a normal Bukkit Event Listener and call your own hook. You can even have an abstract class extend from ItemBehavior, then have your behaviors extend from that to implement your own hooks as well.
 
 ```kotlin
 class MyBehavior : ItemBehavior(id(MyPlugin, "my_behavior")) {
