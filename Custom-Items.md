@@ -185,5 +185,21 @@ val MyCustomItem = customItem<MyCuTItemStack>(id(MyPlugin, "my_custom_item"), Ma
 val myCuTItemStack : MyCuTItemStack = MyCustomItem.createItemStack(1) // The parameter is the quantity.
 ```
 
-# Conclusion
-Using all of these tools currently available lead to immense boosts in productivity in PaperMC, and coupled with the other features of CuTAPI, can bring your plugins to the next level.
+# Textures
+Textures are currently able to be added to an item like so:
+```kotlin
+val MyCustomItem = customItem<MyCuTItemStack>(id(MyPlugin, "my_custom_item"), Material.GOLDEN_SWORD) {
+    behavior(LightningStrikeBehavior(10.0))
+    texture = personalized(
+        ref(MyPlugin, "/items/my_texture.png")
+    )
+    display {
+        name = "Hello, ${viewer}!".colored
+
+        text("I'm lore!".colored)
+        text("I'm &oalso&r lore!".colored)
+        emptyLine()
+    }
+}
+```
+*NOTE: This may change in the future to instead be in the `display` block.*
