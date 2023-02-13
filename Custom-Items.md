@@ -59,7 +59,7 @@ fun onDamageEntity(attacker: LivingEntity, victim: LivingEntity, mainHandItem: C
 
 ## Creating an ItemBehavior
 ```kotlin
-class LightningStrikeBehavior(damage: Int) : ItemBehavior() {
+class LightningStrikeBehavior(damage: Int) : ItemBehavior(id(MyPlugin, "lightning_strike")) {
     override fun onDamageEntity(
         attacker: LivingEntity,
         victim: LivingEntity,
