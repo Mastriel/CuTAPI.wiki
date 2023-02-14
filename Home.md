@@ -35,15 +35,15 @@ dependencies {
 ```
 
 #### Maven
+Add this to your `pom.xml` repositories:
 ```xml
-<repositories>
-    <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
-    </repository>
-</repositories>
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
 ```
 
+Add this to your `pom.xml` dependencies:
 ```xml
 <dependency>
     <groupId>com.github.Mastriel</groupId>
