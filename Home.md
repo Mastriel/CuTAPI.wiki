@@ -15,8 +15,11 @@ In future releases, there will be more commands to manipulate items and other fe
 
 Create yourself a new PaperMC plugin, preferably using Kotlin (or add this to your existing plugin).
 
-Add this to your `build.gradle.kts` file. Other build systems work, but you may want to get the 
+I'd recommend using Gradle Kotlin or Maven. Other build systems work, but you may want to get the 
 details for those from [JitPack](https://jitpack.io/#Mastriel/CuTAPI).
+
+#### Gradle Kotlin
+Add this to your `build.gradle.kts` file. 
 ```kotlin
 repositories {
     maven {
@@ -26,9 +29,27 @@ repositories {
 }
 
 dependencies {
-    // You can also specify a commit hash to get a specific version.
+    // You can also specify a commit hash or a tag to get a specific version.
     implementation("com.github.Mastriel:CuTAPI:-SNAPSHOT")     
 }
+```
+
+#### Maven
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+```
+
+```xml
+<dependency>
+    <groupId>com.github.Mastriel</groupId>
+    <artifactId>CuTAPI</artifactId>
+    <version>-SNAPSHOT</version>
+</dependency>
 ```
 
 ### Registering your plugin
