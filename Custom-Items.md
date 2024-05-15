@@ -190,11 +190,9 @@ Textures are currently able to be added to an item like so:
 ```kotlin
 val MyCustomItem = customItem<MyCuTItemStack>(id(MyPlugin, "my_custom_item"), Material.GOLDEN_SWORD) {
     behavior(LightningStrikeBehavior(10.0))
-    texture = personalized(
-        ref(MyPlugin, "/items/my_texture.png")
-    )
     display {
         name = "Hello, ${viewer}!".colored
+        texture = ref(MyPlugin, "/items/my_texture.png")
 
         text("I'm lore!".colored)
         text("I'm &oalso&r lore!".colored)
