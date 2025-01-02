@@ -192,7 +192,7 @@ val MyCustomItem = customItem<MyCuTItemStack>(id(MyPlugin, "my_custom_item"), Ma
     behavior(LightningStrikeBehavior(10.0))
     display {
         name = "Hello, ${viewer}!".colored
-        texture = ref(MyPlugin, "/items/my_texture.png")
+        texture = itemTexture(MyPlugin, "/items/my_texture.png")
 
         text("I'm lore!".colored)
         text("I'm &oalso&r lore!".colored)
@@ -200,4 +200,3 @@ val MyCustomItem = customItem<MyCuTItemStack>(id(MyPlugin, "my_custom_item"), Ma
     }
 }
 ```
-*NOTE: This may change in the future to instead be in the `display` block.*
