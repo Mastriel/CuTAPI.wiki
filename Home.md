@@ -1,10 +1,9 @@
 # Getting Started with CuTAPI
 
 ## As a server admin
-**NOTE: CuTAPI only supports 1.19.2 right now. It's likely that it'll work on other versions, however 1.19.2 is the target for now.**
 
 Firstly, grab a compiled JAR of the plugin from the Releases tab. Secondly, get the JAR file of the plugin that uses CuTAPI 
-and put both JARs in your plugins folder on your Paper server. Lastly, you're going to want to grab yourself the latest version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/).
+and put both JARs in your plugins folder on your Paper server.
 
 That's it! To get custom items, you can use `/cutgive <player> <namespaced-item> [quantity]` (which requires permission `cutapi.admin.give`).
 In future releases, there will be more commands to manipulate items and other features added.
@@ -56,7 +55,7 @@ Add this to your `pom.xml` dependencies:
 This must be done before you can interact with CuTAPI.
 
 ```kotlin
-class MyPlugin : JavaPlugin() {
+class MyPlugin : JavaPlugin(), CuTPlugin {
     override fun onEnable() {
         // my_plugin can be anything you'd like; it's the namespace for your plugin.
         CuTAPI.registerPlugin(this, "my_plugin")
